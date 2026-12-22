@@ -23,6 +23,7 @@
 - **Операционные системы:** Linux, Windows, FreeRTOS
 - **Библиотеки:** HAL, LL, CMSIS
 - **Автоматические сборки проекта:** CMake
+- **ИИ:** ChatGPT CodeX, DeepSeek, Gemini
 ---
 
 ## 📂 Опыт работы
